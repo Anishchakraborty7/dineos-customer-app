@@ -1,0 +1,35 @@
+{
+    "name": "The Spice Garden",
+    "short_name": "Spice Garden",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0F0F1A",
+    "theme_color": "#FF6B35",
+    "description": "Authentic Flavors, Modern Dining. Order online, reserve a table.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
